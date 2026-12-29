@@ -89,11 +89,11 @@ The dashboard brings together:
 - Remediation metrics.
 - Warehouse and category slicers.
 
-**Dashboard screenshot:** Add the exported dashboard image to `screenshots/dashboard.png` and embed it here:
+**Power BI Dashboard Preview**
 
-```md
-![Power BI Dashboard](screenshots/dashboard.png)
-```
+![Power BI Dashboard](dashboard.jpeg)
+
+[Open the Power BI report file](dashboard.pbix)
 
 ## Repository Structure
 
