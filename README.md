@@ -91,7 +91,7 @@ The dashboard brings together:
 
 **Power BI Dashboard Preview**
 
-![Power BI Dashboard](https://raw.githubusercontent.com/erhankurnaz26/warehouse-data-quality-governance/main/dashboard.jpeg)
+![Power BI Dashboard](https://raw.githubusercontent.com/erhankurnaz26/warehouse-data-quality-governance/main/dashboard_preview.jpg)
 
 [Open the Power BI report file](dashboard.pbix)
 
